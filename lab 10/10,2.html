@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 2 - Keyboard</title>
+    <link rel="stylesheet" href="10,2.css">
+</head>
+<body>
+
+    <div class="content">
+        <h1>Peripherals Manager</h1>
+        <button>Add Device</button>
+    </div>
+
+    <div class="overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <span>Keyboard Settings</span>
+                <span class="close">&times;</span>
+            </div>
+            
+            <div class="modal-body">
+                <label>Manufacturer / Model:</label>
+                <input type="text" placeholder="Logitech MX Keys...">
+
+                <label>Connection Type:</label>
+                <select>
+                    <option>Wired (USB cable)</option>
+                    <option>Wireless (Radio 2.4GHz)</option>
+                    <option>Bluetooth</option>
+                </select>
+
+                <label>Interface:</label>
+                <input type="text" placeholder="USB Type-C / USB 3.0">
+
+                <label>Key Type:</label>
+                <select>
+                    <option>Membrane</option>
+                    <option>Mechanical</option>
+                    <option>Scissor</option>
+                    <option>Optical</option>
+                </select>
+
+                <label>Body Color:</label>
+                <input type="text" placeholder="Black / White / RGB">
+
+                <label>Device Image:</label>
+                <div class="file-box">
+                    
+                    <div class="preview"><img src="https://www.3ona51.com/images/products/gaming-keyboards/hator-skyfall-tkl-pro-mint-htk-659/01.jpg" alt=""></div>
+                    <input type="file">
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="confirm-btn">Save Keyboard</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

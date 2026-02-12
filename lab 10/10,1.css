@@ -1,0 +1,67 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    padding: 50px;
+}
+
+.card {
+    background-color: #9bd6cd;
+    width: 500px;
+    position: relative;
+    padding-bottom: 20px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: #e86e37;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+form {
+    padding: 0 30px;
+    position: relative;
+    z-index: 2;
+}
+
+label {
+    display: block;
+    color: #4a6b66;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #7cbdb2;
+    background-color: rgba(255, 255, 255, 0.4);
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.col {
+    flex: 1;
+}
+
+.dates {
+    display: flex;
+    gap: 10px;
+}
+
+.flag {
+    position: absolute;
+    bottom: -10px;
+    right: -20px;
+    width: 150px;
+    z-index: 1;
+}
